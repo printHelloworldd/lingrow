@@ -1,0 +1,396 @@
+id,language,family,link
+1,Swahili,"Niger-Congo, Bantoid",https://wold.clld.org/language/1
+2,Iraqw,"Afro-Asiatic, Southern Cushitic",https://wold.clld.org/language/2
+3,Gawwada,"Afro-Asiatic, Eastern Cushitic",https://wold.clld.org/language/3
+4,Hausa,"Afro-Asiatic, West Chadic",https://wold.clld.org/language/4
+5,Kanuri,"Nilo-Saharan, Western Saharan",https://wold.clld.org/language/5
+6,Tarifiyt Berber,"Afro-Asiatic, Berber",https://wold.clld.org/language/6
+7,Seychelles Creole,"other, Creoles and Pidgins",https://wold.clld.org/language/7
+8,Romanian,"Indo-European, Romance",https://wold.clld.org/language/8
+9,Selice Romani,Indo-European,https://wold.clld.org/language/9
+10,Lower Sorbian,"Indo-European, Slavic",https://wold.clld.org/language/10
+11,Old High German,"Indo-European, Germanic",https://wold.clld.org/language/11
+12,Dutch,"Indo-European, Germanic",https://wold.clld.org/language/12
+13,English,"Indo-European, Germanic",https://wold.clld.org/language/13
+14,Kildin Saami,"Uralic, Saami",https://wold.clld.org/language/14
+15,Bezhta,"Nakh-Daghestanian, Avar-Andic-Tsezic",https://wold.clld.org/language/15
+16,Archi,"Nakh-Daghestanian, Lezgic",https://wold.clld.org/language/16
+17,Manange,Tibeto-Burman,https://wold.clld.org/language/17
+18,Ket,"Yeniseian, Yeniseian",https://wold.clld.org/language/18
+19,Sakha,"Altaic, Turkic",https://wold.clld.org/language/19
+20,Oroqen,Tungusic,https://wold.clld.org/language/20
+21,Japanese,"Japanese, Japanese",https://wold.clld.org/language/21
+22,Mandarin Chinese,"Sino-Tibetan, Chinese",https://wold.clld.org/language/22
+23,Thai,"Tai-Kadai, Kam-Tai",https://wold.clld.org/language/23
+24,Vietnamese,"Austro-Asiatic, Viet-Muong",https://wold.clld.org/language/24
+25,White Hmong,"Hmong-Mien, Hmong-Mien",https://wold.clld.org/language/25
+26,Ceq Wong,"Austro-Asiatic, Aslian",https://wold.clld.org/language/26
+27,Indonesian,"Austronesian, Malayic",https://wold.clld.org/language/27
+28,Malagasy,"Austronesian, Barito",https://wold.clld.org/language/28
+29,Takia,"Austronesian, Oceanic",https://wold.clld.org/language/29
+30,Hawaiian,"Austronesian, Oceanic",https://wold.clld.org/language/30
+31,Gurindji,"Australian, Pama-Nyungan",https://wold.clld.org/language/31
+32,Yaqui,"Uto-Aztecan, Cahita",https://wold.clld.org/language/32
+33,Zinacantán Tzotzil,"Mayan, Mayan",https://wold.clld.org/language/33
+34,Q'eqchi',"Mayan, Mayan",https://wold.clld.org/language/34
+35,Otomi,"Oto-Manguean, Otomian",https://wold.clld.org/language/35
+36,Saramaccan,"other, Creoles and Pidgins",https://wold.clld.org/language/36
+37,Imbabura Quechua,"Quechuan, Quechuan",https://wold.clld.org/language/37
+38,Kali'na,Cariban,https://wold.clld.org/language/38
+39,Hup,Nadahup,https://wold.clld.org/language/39
+40,Wichí,"Matacoan, Matacoan",https://wold.clld.org/language/40
+41,Mapudungun,"Araucanian, Araucanian",https://wold.clld.org/language/41
+42,Bantu,Niger-Congo,https://wold.clld.org/language/42
+43,Afro-Asiatic,,https://wold.clld.org/language/43
+44,Ainu,"Ainu, Ainu",https://wold.clld.org/language/44
+45,Akkadian,"Afro-Asiatic, Semitic",https://wold.clld.org/language/45
+46,Alanian,"Indo-European, Iranian",https://wold.clld.org/language/46
+47,Albanian,"Indo-European, Albanian",https://wold.clld.org/language/47
+48,Algonquian (Powhatan),Algic,https://wold.clld.org/language/48
+49,Altaic,,https://wold.clld.org/language/49
+50,Aluku,"Indo-European, Germanic",https://wold.clld.org/language/50
+51,Amharic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/51
+52,Egyptian,Afro-Asiatic,https://wold.clld.org/language/52
+53,Arabic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/53
+54,Arabic (Moroccan),"Afro-Asiatic, Semitic",https://wold.clld.org/language/54
+55,Arawakan (Haiti),Arawakan,https://wold.clld.org/language/55
+56,Arawakan,,https://wold.clld.org/language/56
+57,Armenian,Indo-European,https://wold.clld.org/language/57
+58,Indo-Portuguese,"Indo-European, Romance",https://wold.clld.org/language/58
+59,Assyrian,"Afro-Asiatic, Semitic",https://wold.clld.org/language/59
+60,Austro-Asiatic,,https://wold.clld.org/language/60
+61,Austronesian,,https://wold.clld.org/language/61
+62,Avar,"Nakh-Daghestanian, Avar-Andic-Tsezic",https://wold.clld.org/language/62
+63,Aymara,"Aymaran, Aymaran",https://wold.clld.org/language/63
+64,Azerbaijani,"Altaic, Turkic",https://wold.clld.org/language/64
+65,Balinese,"Austronesian, Bali-Sasak",https://wold.clld.org/language/65
+66,Baltic,Indo-European,https://wold.clld.org/language/66
+67,Banda,Niger-Congo,https://wold.clld.org/language/67
+68,Banjarese,"Austronesian, Malayic",https://wold.clld.org/language/68
+69,Barbacoan,,https://wold.clld.org/language/69
+70,Bargam,"Trans-New Guinea, Madang",https://wold.clld.org/language/70
+71,Bemba,"Niger-Congo, Bantoid",https://wold.clld.org/language/71
+72,Bengali,"Indo-European, Indic",https://wold.clld.org/language/72
+73,Benue-Congo,Niger-Congo,https://wold.clld.org/language/73
+74,Berber,Afro-Asiatic,https://wold.clld.org/language/74
+75,Bulgarian,"Indo-European, Slavic",https://wold.clld.org/language/75
+76,Burushaski,"Burushaski, Burushaski",https://wold.clld.org/language/76
+77,Buryat,Mongolic,https://wold.clld.org/language/77
+78,Cantonese,"Sino-Tibetan, Chinese",https://wold.clld.org/language/78
+79,Carib,"Cariban, Cariban",https://wold.clld.org/language/79
+80,Celtic,Indo-European,https://wold.clld.org/language/80
+81,Central Tai,Tai-Kadai,https://wold.clld.org/language/81
+82,Ch’ao-chou,"Sino-Tibetan, Chinese",https://wold.clld.org/language/82
+83,Ch’olan,Mayan,https://wold.clld.org/language/83
+84,Ch’olti’,"Mayan, Mayan",https://wold.clld.org/language/84
+85,Ch’orti’,Mayan,https://wold.clld.org/language/85
+86,Chadic,Afro-Asiatic,https://wold.clld.org/language/86
+87,Cham,Austronesian,https://wold.clld.org/language/87
+88,Chamic,Austronesian,https://wold.clld.org/language/88
+89,Chinese,Sino-Tibetan,https://wold.clld.org/language/89
+90,Hokkien,"Sino-Tibetan, Chinese",https://wold.clld.org/language/90
+91,Min,"Sino-Tibetan, Chinese",https://wold.clld.org/language/91
+92,Northern Chinese,Sino-Tibetan,https://wold.clld.org/language/92
+93,Chol,"Mayan, Mayan",https://wold.clld.org/language/93
+94,Chontal,Tequistlatecan,https://wold.clld.org/language/94
+95,Chuj,"Mayan, Mayan",https://wold.clld.org/language/95
+96,Latin,"Indo-European, Romance",https://wold.clld.org/language/96
+97,Classical Arabic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/97
+98,Classical Greek,"Indo-European, Greek",https://wold.clld.org/language/98
+99,Germanic,Indo-European,https://wold.clld.org/language/99
+100,Comorian,"Niger-Congo, Bantoid",https://wold.clld.org/language/100
+101,Coptic,"Afro-Asiatic, Egyptian-Coptic",https://wold.clld.org/language/101
+102,Cuzco Quechua,Quechuan,https://wold.clld.org/language/102
+103,Czech,"Indo-European, Slavic",https://wold.clld.org/language/103
+104,Dagur,"Altaic, Mongolic",https://wold.clld.org/language/104
+105,Datooga,"Nilo-Saharan, Nilotic",https://wold.clld.org/language/105
+106,Dendi,"Nilo-Saharan, Songhay",https://wold.clld.org/language/106
+107,Dharuk,"Australian, Pama-Nyungan",https://wold.clld.org/language/107
+108,Dravidian,,https://wold.clld.org/language/108
+109,Madurese,"Austronesian, Madurese",https://wold.clld.org/language/109
+110,Khmer,"Austro-Asiatic, Khmer",https://wold.clld.org/language/110
+111,Turkic,Altaic,https://wold.clld.org/language/111
+112,East Turkic,"Altaic, Turkic",https://wold.clld.org/language/112
+113,Eastern Abenaki,"Algic, Algonquian",https://wold.clld.org/language/113
+114,Eastern Bantu,"Niger-Congo, Bantoid",https://wold.clld.org/language/114
+115,Spanish,"Indo-European, Romance",https://wold.clld.org/language/115
+116,European Colonial Language,,https://wold.clld.org/language/116
+117,Evenki,"Altaic, Tungusic",https://wold.clld.org/language/117
+118,Fennic,Uralic,https://wold.clld.org/language/118
+119,Fijian,"Austronesian, Oceanic",https://wold.clld.org/language/119
+120,Finno-Ugric,Uralic,https://wold.clld.org/language/120
+121,Fon,"Niger-Congo, Kwa",https://wold.clld.org/language/121
+122,Frankish,"Indo-European, Germanic",https://wold.clld.org/language/122
+123,French,"Indo-European, Romance",https://wold.clld.org/language/123
+124,French (Anglo-Norman),"Indo-European, Romance",https://wold.clld.org/language/124
+125,Old French,"Indo-European, Romance",https://wold.clld.org/language/125
+126,French (Picard),"Indo-European, Romance",https://wold.clld.org/language/126
+127,French (Walloon),"Indo-European, Romance",https://wold.clld.org/language/127
+128,Ful,"Niger-Congo, Northern Atlantic",https://wold.clld.org/language/128
+129,Gaelic,"Indo-European, Celtic",https://wold.clld.org/language/129
+130,Gajirrabeng,"Australian, Djeragan",https://wold.clld.org/language/130
+131,Gbe,"Niger-Congo, Kwa",https://wold.clld.org/language/131
+132,Ge‘ez,"Afro-Asiatic, Semitic",https://wold.clld.org/language/132
+133,Gedaged,"Austronesian, Oceanic",https://wold.clld.org/language/133
+134,Georgian,"Kartvelian, Kartvelian",https://wold.clld.org/language/134
+135,German,"Indo-European, Germanic",https://wold.clld.org/language/135
+136,German (Austrian),"Indo-European, Germanic",https://wold.clld.org/language/136
+137,Early New High German,"Indo-European, Germanic",https://wold.clld.org/language/137
+138,Low German,"Indo-European, Germanic",https://wold.clld.org/language/138
+139,Middle High German,"Indo-European, Germanic",https://wold.clld.org/language/139
+140,Middle Low German,"Indo-European, Germanic",https://wold.clld.org/language/140
+141,New High German,"Indo-European, Germanic",https://wold.clld.org/language/141
+142,German (Upper Saxon),"Indo-European, Germanic",https://wold.clld.org/language/142
+143,East Middle German,"Indo-European, Germanic",https://wold.clld.org/language/143
+144,West Germanic,"Indo-European, Germanic",https://wold.clld.org/language/144
+145,Gothic,"Indo-European, Germanic",https://wold.clld.org/language/145
+146,Greater Tzeltalan,Mayan,https://wold.clld.org/language/146
+147,Greek,"Indo-European, Greek",https://wold.clld.org/language/147
+148,Guaraní,"Tupian, Tupi-Guaraní",https://wold.clld.org/language/148
+149,Gününa Yajüch,Chon,https://wold.clld.org/language/149
+150,Guugu Yimidhirr,"Australian, Pama-Nyungan",https://wold.clld.org/language/150
+151,Guyanese French Creole,"Indo-European, Romance",https://wold.clld.org/language/151
+152,Hebrew,"Afro-Asiatic, Semitic",https://wold.clld.org/language/152
+153,High German,"Indo-European, Germanic",https://wold.clld.org/language/153
+154,Hindi-Urdu,Indo-European,https://wold.clld.org/language/154
+155,Arabic (Hispanic),"Afro-Asiatic, Semitic",https://wold.clld.org/language/155
+156,Hmong-Mien,,https://wold.clld.org/language/156
+157,Huastec,"Mayan, Mayan",https://wold.clld.org/language/157
+158,Hungarian,"Uralic, Ugric",https://wold.clld.org/language/158
+159,Igbo,"Niger-Congo, Igboid",https://wold.clld.org/language/159
+160,Illyrian,Indo-European,https://wold.clld.org/language/160
+161,English (Indian),"Indo-European, Germanic",https://wold.clld.org/language/161
+162,French (Indian Ocean),"Indo-European, Romance",https://wold.clld.org/language/162
+163,Arabic (Indian Ocean),"Afro-Asiatic, Semitic",https://wold.clld.org/language/163
+164,Indo-European,,https://wold.clld.org/language/164
+165,Indo-Iranian,Indo-European,https://wold.clld.org/language/165
+166,Portuguese (Indian),"Indo-European, Romance",https://wold.clld.org/language/166
+167,Iranian,Indo-European,https://wold.clld.org/language/167
+168,Middle Persian,Indo-European,https://wold.clld.org/language/168
+169,Italian,"Indo-European, Romance",https://wold.clld.org/language/169
+170,Old Italian,"Indo-European, Romance",https://wold.clld.org/language/170
+171,Itzaj,"Mayan, Mayan",https://wold.clld.org/language/171
+172,Jah Hut,"Austro-Asiatic, Aslian",https://wold.clld.org/language/172
+173,Jaminjung,"Australian, Jaminjungan",https://wold.clld.org/language/173
+174,Jaru,"Australian, Pama-Nyungan",https://wold.clld.org/language/174
+175,Javanese,"Austronesian, Javanese",https://wold.clld.org/language/175
+176,Jingulu,West Barkly,https://wold.clld.org/language/176
+177,K’iche’an,"Mayan, Mayan",https://wold.clld.org/language/177
+178,Kalmyk,"Altaic, Mongolic",https://wold.clld.org/language/178
+179,Kam-Sui,Tai-Kadai,https://wold.clld.org/language/179
+180,Kannada,"Dravidian, Southern Dravidian",https://wold.clld.org/language/180
+181,Karelian,"Uralic, Finnic",https://wold.clld.org/language/181
+182,Karranga,"Australian, Pama-Nyungan",https://wold.clld.org/language/182
+183,Kaurna,"Australian, Pama-Nyungan",https://wold.clld.org/language/183
+184,Khalkha,"Altaic, Mongolic",https://wold.clld.org/language/184
+185,Kija,Djeragan,https://wold.clld.org/language/185
+186,Komi,"Uralic, Finnic",https://wold.clld.org/language/186
+187,Kongo,"Niger-Congo, Bantoid",https://wold.clld.org/language/187
+188,Konso,"Afro-Asiatic, Eastern Cushitic",https://wold.clld.org/language/188
+189,Korean,"Korean, Korean",https://wold.clld.org/language/189
+190,Kriol,"Indo-European, Germanic",https://wold.clld.org/language/190
+191,Kurdish,Indo-European,https://wold.clld.org/language/191
+192,Lak,"Nakh-Daghestanian, Lak-Dargwa",https://wold.clld.org/language/192
+193,Lao,"Tai-Kadai, Kam-Tai",https://wold.clld.org/language/193
+194,Late Latin,"Indo-European, Romance",https://wold.clld.org/language/194
+195,Medieval Latin,"Indo-European, Romance",https://wold.clld.org/language/195
+196,Vulgar Latin,"Indo-European, Romance",https://wold.clld.org/language/196
+197,Nheengatú,Tupian,https://wold.clld.org/language/197
+198,Loango,Bantoid,https://wold.clld.org/language/198
+199,Lolo-Burmese,Sino-Tibetan,https://wold.clld.org/language/199
+200,Arabic (Maghrebi),"Afro-Asiatic, Semitic",https://wold.clld.org/language/200
+201,Makua,"Niger-Congo, Bantoid",https://wold.clld.org/language/201
+202,Malay,"Austronesian, Malayic",https://wold.clld.org/language/202
+203,Malayalam,"Dravidian, Southern Dravidian",https://wold.clld.org/language/203
+204,Malgwa,"Afro-Asiatic, Biu-Mandara",https://wold.clld.org/language/204
+205,Mande,Niger-Congo,https://wold.clld.org/language/205
+206,Mandinka,"Niger-Congo, Western Mande",https://wold.clld.org/language/206
+207,Māori,"Austronesian (Eastern Malayo-Polynesian), Oceanic",https://wold.clld.org/language/207
+208,French (Mauritian),"Indo-European, Romance",https://wold.clld.org/language/208
+209,Mende,"Niger-Congo, Western Mande",https://wold.clld.org/language/209
+210,Spanish (Mexican),"Indo-European, Romance",https://wold.clld.org/language/210
+211,Middle Chinese,Sino-Tibetan,https://wold.clld.org/language/211
+212,Middle Dutch,"Indo-European, Germanic",https://wold.clld.org/language/212
+213,Middle French,"Indo-European, Romance",https://wold.clld.org/language/213
+214,Middle Iranian,Indo-European,https://wold.clld.org/language/214
+215,Middle Mon,Austro-Asiatic,https://wold.clld.org/language/215
+216,Middle North Germanic,"Indo-European, Germanic",https://wold.clld.org/language/216
+217,Mikmaq,"Algic, Algonquian",https://wold.clld.org/language/217
+218,Minangkabau,"Austronesian, Malayic",https://wold.clld.org/language/218
+219,Miriwung,"Australian, Djeragan",https://wold.clld.org/language/219
+220,Mixe-Zoquean,Oto-Manguean,https://wold.clld.org/language/220
+221,Mocho,Mayan,https://wold.clld.org/language/221
+222,Modern Khmer,Austro-Asiatic,https://wold.clld.org/language/222
+223,Modern Mon,Austro-Asiatic,https://wold.clld.org/language/223
+224,Mon,"Austro-Asiatic, Monic",https://wold.clld.org/language/224
+225,Mon-Khmer,Austro-Asiatic,https://wold.clld.org/language/225
+226,Mongolian,"Altaic, Mongolic",https://wold.clld.org/language/226
+227,Mongolic,Altaic,https://wold.clld.org/language/227
+228,Mopan,"Mayan, Mayan",https://wold.clld.org/language/228
+229,Mudburra,"Australian, Pama-Nyungan",https://wold.clld.org/language/229
+230,Nahuatl,"Uto-Aztecan, Aztecan",https://wold.clld.org/language/230
+231,Narragansett,"Algic, Algonquian",https://wold.clld.org/language/231
+232,Neo-Latin,"Indo-European, Romance",https://wold.clld.org/language/232
+233,Nepali,"Indo-European, Indic",https://wold.clld.org/language/233
+234,Ngaliwurru,"Australian, Jaminjungan",https://wold.clld.org/language/234
+235,Ngardi,"Australian, Pama-Nyungan",https://wold.clld.org/language/235
+236,Ngarinyman,"Australian, Pama-Nyungan",https://wold.clld.org/language/236
+237,Niger-Congo,,https://wold.clld.org/language/237
+238,Nilo-Saharan,,https://wold.clld.org/language/238
+239,Nobonob,"Trans-New Guinea, Madang",https://wold.clld.org/language/239
+240,North Germanic,"Indo-European, Germanic",https://wold.clld.org/language/240
+241,Norwegian,"Indo-European, Germanic",https://wold.clld.org/language/241
+242,Nungali,Jaminjungan,https://wold.clld.org/language/242
+243,Nupe,"Niger-Congo, Nupoid",https://wold.clld.org/language/243
+244,Nyamwezi,"Niger-Congo, Bantoid",https://wold.clld.org/language/244
+245,Nyungar,"Australian, Pama-Nyungan",https://wold.clld.org/language/245
+246,Occitan,"Indo-European, Romance",https://wold.clld.org/language/246
+247,Oghur,"Altaic, Turkic",https://wold.clld.org/language/247
+248,Old Chinese,Sino-Tibetan,https://wold.clld.org/language/248
+249,Old Frisian,"Indo-European, Germanic",https://wold.clld.org/language/249
+250,Indic,Indo-European,https://wold.clld.org/language/250
+251,Sanskrit,"Indo-European, Indic",https://wold.clld.org/language/251
+252,Old Irish,"Indo-European, Celtic",https://wold.clld.org/language/252
+253,Old Javanese,Austronesian,https://wold.clld.org/language/253
+254,Old Khmer,Austro-Asiatic,https://wold.clld.org/language/254
+255,Old Lithuaninian,Indo-European,https://wold.clld.org/language/255
+256,Old Mon,"Austro-Asiatic, Monic",https://wold.clld.org/language/256
+257,Old Norse,"Indo-European, Germanic",https://wold.clld.org/language/257
+258,Old Persian,Indo-European,https://wold.clld.org/language/258
+259,Old Provençal,"Indo-European, Romance",https://wold.clld.org/language/259
+260,Old Russian,Indo-European,https://wold.clld.org/language/260
+261,Old Slavic,"Indo-European, Slavic",https://wold.clld.org/language/261
+262,Old Thai,"Tai-Kadai, Kam-Tai",https://wold.clld.org/language/262
+263,Oromo,Afro-Asiatic,https://wold.clld.org/language/263
+264,Ossetian,"Indo-European, Iranian",https://wold.clld.org/language/264
+265,Pacific Pidgin English,"Indo-European, Germanic",https://wold.clld.org/language/265
+266,Pali,Indo-European,https://wold.clld.org/language/266
+267,Pama-Nyungan,Australian,https://wold.clld.org/language/267
+268,Munda,Austro-Asiatic,https://wold.clld.org/language/268
+269,Persian,"Indo-European, Iranian",https://wold.clld.org/language/269
+270,Elamite,isolate,https://wold.clld.org/language/270
+271,Phoenician,"Afro-Asiatic, Semitic",https://wold.clld.org/language/271
+272,Pilagá,"Guaicuruan, Guaicuruan",https://wold.clld.org/language/272
+273,Polish,"Indo-European, Slavic",https://wold.clld.org/language/273
+274,Portuguese,"Indo-European, Romance",https://wold.clld.org/language/274
+275,Batavian Portuguese Creole,"Indo-European, Romance",https://wold.clld.org/language/275
+276,Pre-Malagasy,Austronesian,https://wold.clld.org/language/276
+277,Pre-Minangkabau,Austronesian,https://wold.clld.org/language/277
+278,Pre-Oromo,Afro-Asiatic,https://wold.clld.org/language/278
+279,Pre-Rangi,"Niger-Congo, Bantoid",https://wold.clld.org/language/279
+280,Pre-Sandawe,isolate,https://wold.clld.org/language/280
+281,Proto-Austronesian,Austronesian,https://wold.clld.org/language/281
+282,Proto-Austroasiatic,Austro-Asiatic,https://wold.clld.org/language/282
+283,Proto Central-Eastern Malayo-Polynesian,Austronesian,https://wold.clld.org/language/283
+284,Proto-Malayo-Polynesian,Austronesian,https://wold.clld.org/language/284
+285,Proto-Mon-Khmer,Austro-Asiatic,https://wold.clld.org/language/285
+286,Proto-Oceanic,"Austronesian, Oceanic",https://wold.clld.org/language/286
+287,Proto-Altaic,Altaic,https://wold.clld.org/language/287
+288,Proto-Chadic,Afro-Asiatic,https://wold.clld.org/language/288
+289,Proto-Finnic,"Uralic, Finnic",https://wold.clld.org/language/289
+290,Proto-Germanic,"Indo-European, Germanic",https://wold.clld.org/language/290
+291,Proto-Greater Kanjobalan,Mayan,https://wold.clld.org/language/291
+292,Proto-Hmong-Mien,Hmong-Mien,https://wold.clld.org/language/292
+293,Proto-Indo-European,Indo-European,https://wold.clld.org/language/293
+294,Proto-Mixe-Zoquean,Mixe-Zoque,https://wold.clld.org/language/294
+295,Proto-Mixean,Mixe-Zoque,https://wold.clld.org/language/295
+296,Proto-Mongolic,"Altaic, Mongolic",https://wold.clld.org/language/296
+297,Proto-Semitic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/297
+298,Proto-Slavic,Indo-European,https://wold.clld.org/language/298
+299,Proto-Tai,"Tai-Kadai, Kam-Tai",https://wold.clld.org/language/299
+300,Proto-West Chadic,"Afro-Asiatic, West Chadic",https://wold.clld.org/language/300
+301,Proto-Yucatecan,Mayan,https://wold.clld.org/language/301
+302,Q’anjob’alan,Mayan,https://wold.clld.org/language/302
+303,Qiangic,Tibeto-Burman,https://wold.clld.org/language/303
+304,Quechua,"Quechuan, Quechuan",https://wold.clld.org/language/304
+305,Quiche,Mayan,https://wold.clld.org/language/305
+306,Ramoaaina,"Austronesian, Oceanic",https://wold.clld.org/language/306
+307,Rarotongan,"Austronesian, Oceanic",https://wold.clld.org/language/307
+308,Romance,"Indo-European, Romance",https://wold.clld.org/language/308
+309,Russian,"Indo-European, Slavic",https://wold.clld.org/language/309
+310,Ryukyuan,Japanese,https://wold.clld.org/language/310
+311,Saharan,Nilo-Saharan,https://wold.clld.org/language/311
+312,Sambaa,"Niger-Congo, Bantoid",https://wold.clld.org/language/312
+313,Sandawe,"Khoisan, Sandawe",https://wold.clld.org/language/313
+314,Gaelic (Scottish),"Indo-European, Celtic",https://wold.clld.org/language/314
+315,Selkup,"Uralic, Samoyedic",https://wold.clld.org/language/315
+316,Semitic,Afro-Asiatic,https://wold.clld.org/language/316
+317,Sena,"Niger-Congo, Bantoid",https://wold.clld.org/language/317
+318,Serbian,Indo-European,https://wold.clld.org/language/318
+319,Slavic,Indo-European,https://wold.clld.org/language/319
+320,East Slavic,"Indo-European, Slavic",https://wold.clld.org/language/320
+321,Slovak,"Indo-European, Slavic",https://wold.clld.org/language/321
+322,Songhay,Nilo-Saharan,https://wold.clld.org/language/322
+323,South Aslian,"Austro-Asiatic, Aslian",https://wold.clld.org/language/323
+324,South Slavic,"Indo-European, Slavic",https://wold.clld.org/language/324
+325,Macedonian,"Indo-European, Slavic",https://wold.clld.org/language/325
+326,Slovenian,Indo-European,https://wold.clld.org/language/326
+327,South Sulawesi,"Austronesian, Sulawesi",https://wold.clld.org/language/327
+328,South Cushitic,Afro-Asiatic,https://wold.clld.org/language/328
+329,Southern Chinese,Sino-Tibetan,https://wold.clld.org/language/329
+330,Wardaman,"Australian, Yangmanic",https://wold.clld.org/language/330
+331,Sranan,"other, Creoles and Pidgins",https://wold.clld.org/language/331
+332,Standard Arabic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/332
+333,Sundanese,"Austronesian, Sundanese",https://wold.clld.org/language/333
+334,Suriname Portuguese,"Indo-European, Romance",https://wold.clld.org/language/334
+335,Tahitian,"Austronesian, Oceanic",https://wold.clld.org/language/335
+336,Tai,"Tai-Kadai, Kam-Tai",https://wold.clld.org/language/336
+337,Taino,Arawakan,https://wold.clld.org/language/337
+338,Tamasheq,"Afro-Asiatic, Berber",https://wold.clld.org/language/338
+339,Tamil,"Dravidian, Southern Dravidian",https://wold.clld.org/language/339
+340,Tatar,"Altaic, Turkic",https://wold.clld.org/language/340
+341,Tharrgari,"Australian, Pama-Nyungan",https://wold.clld.org/language/341
+342,Tibetan,Sino-Tibetan,https://wold.clld.org/language/342
+343,Tibeto-Burman,Sino-Tibetan,https://wold.clld.org/language/343
+344,Loloish,"Sino-Tibetan, Burmese-Lolo",https://wold.clld.org/language/344
+345,Toba Batak,Austronesian,https://wold.clld.org/language/345
+346,Tocharian A,Indo-European,https://wold.clld.org/language/346
+347,Tocharian B,Indo-European,https://wold.clld.org/language/347
+348,Tojolabal,"Mayan, Mayan",https://wold.clld.org/language/348
+349,Tok Pisin,"other, Creoles and Pidgins",https://wold.clld.org/language/349
+350,Tolai,"Austronesian, Oceanic",https://wold.clld.org/language/350
+351,Tubu,"Nilo-Saharan, Western Saharan",https://wold.clld.org/language/351
+352,Tukano,Tucanoan,https://wold.clld.org/language/352
+353,Tupí,Tupian,https://wold.clld.org/language/353
+354,Tupi-Guaraní,Tupian,https://wold.clld.org/language/354
+355,Oghuric,"Altaic, Turkic",https://wold.clld.org/language/355
+356,Turkish,"Altaic, Turkic",https://wold.clld.org/language/356
+357,Tzeltal,"Mayan, Mayan",https://wold.clld.org/language/357
+358,Chamula Tzotzil,Mayan,https://wold.clld.org/language/358
+359,Ukrainian,"Indo-European, Slavic",https://wold.clld.org/language/359
+360,Unidentified,,https://wold.clld.org/language/360
+361,Upper Sorbian,"Indo-European, Slavic",https://wold.clld.org/language/361
+362,Ute,"Uto-Aztecan, Numic",https://wold.clld.org/language/362
+363,Vlax Romani,"Indo-European, Indic",https://wold.clld.org/language/363
+364,Voltaic,Niger-Congo,https://wold.clld.org/language/364
+365,Walmajarri,"Australian, Pama-Nyungan",https://wold.clld.org/language/365
+366,Wambaya,"Australian, West Barkly",https://wold.clld.org/language/366
+367,Warlmanpa,"Australian, Pama-Nyungan",https://wold.clld.org/language/367
+368,Warlpiri,"Australian, Pama-Nyungan",https://wold.clld.org/language/368
+369,Warluwarra,"Australian, Pama-Nyungan",https://wold.clld.org/language/369
+370,Warluwarric,"Australian, Pama-Nyungan",https://wold.clld.org/language/370
+371,Warumungu,"Australian, Pama-Nyungan",https://wold.clld.org/language/371
+372,Waskia,"Trans-New Guinea, Madang",https://wold.clld.org/language/372
+373,Welsh,"Indo-European, Celtic",https://wold.clld.org/language/373
+374,English (West African Coastal),"Indo-European, Germanic",https://wold.clld.org/language/374
+375,French (West African),"Indo-European, Romance",https://wold.clld.org/language/375
+376,Malayo-Polynesian,Austronesian,https://wold.clld.org/language/376
+377,Western Mayan,Mayan,https://wold.clld.org/language/377
+378,Wiradjuri,"Australian, Pama-Nyungan",https://wold.clld.org/language/378
+379,Wolof,"Niger-Congo, Northern Atlantic",https://wold.clld.org/language/379
+380,Tabgač,"Altaic, Mongolic",https://wold.clld.org/language/380
+381,Xiongnu,unclear,https://wold.clld.org/language/381
+382,Yanyuwa,"Australian, Pama-Nyungan",https://wold.clld.org/language/382
+383,Yao,"Niger-Congo, Bantoid",https://wold.clld.org/language/383
+384,Yoruba,"Niger-Congo, Defoid",https://wold.clld.org/language/384
+385,Yucatecan,Mayan,https://wold.clld.org/language/385
+386,Zaramo,"Niger-Congo, Bantoid",https://wold.clld.org/language/386
+387,Zigua,"Niger-Congo, Bantoid",https://wold.clld.org/language/387
+388,Kumyk,"Altaic, Turkic",https://wold.clld.org/language/388
+389,Azeri,"Altaic, Turkic",https://wold.clld.org/language/389
+390,Punic,"Afro-Asiatic, Semitic",https://wold.clld.org/language/390
+391,Tongan,"Austronesian, Oceanic",https://wold.clld.org/language/391
+392,Samoan,"Austronesian, Oceanic",https://wold.clld.org/language/392
+393,Marquesan,"Austronesian, Oceanic",https://wold.clld.org/language/393
+394,Croatian,"Indo-European, Slavic",https://wold.clld.org/language/394
+395,Twi,"Niger-Congo, Kwa",https://wold.clld.org/language/395

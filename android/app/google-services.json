@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1085894418283",
+    "project_id": "lingrow-6d528",
+    "storage_bucket": "lingrow-6d528.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085894418283:android:340a8484953a87b850b62e",
+        "android_client_info": {
+          "package_name": "com.example.lingrow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1085894418283-godolgkkg57v62nrsr47mcojb6027anb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lingrow",
+            "certificate_hash": "b587f9b946788a6c9c532d319963816e101c10c1"
+          }
+        },
+        {
+          "client_id": "1085894418283-75s4abpag6ubaern383b3b945o1rsam5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8yN8QRsFsdguCKrutIptc8lNFGgEAi1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1085894418283-75s4abpag6ubaern383b3b945o1rsam5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1085894418283-u2hlaunk72c4mkolia51ecurqok53j8m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lingrow"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

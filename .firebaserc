@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "prod": "lingrow-6d528",
+    "default": "lingrow-6d528"
+  },
+  "targets": {},
+  "etags": {}
+}

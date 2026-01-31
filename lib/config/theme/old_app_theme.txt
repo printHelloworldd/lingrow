@@ -1,0 +1,258 @@
+static final Map<AppTheme, ThemeData> themes = {
+    AppTheme.lightTheme:
+        ThemeData(
+          useMaterial3: true,
+          brightness: Brightness.light,
+          scaffoldBackgroundColor: lightColors.background,
+          colorScheme: ColorScheme.light(
+            primary: lightColors.primary, // активные элементы
+            secondary: lightColors.secondary, // вспомогательные
+            onSecondary: Colors.white,
+            surface: lightColors.background, // карточки / appBar
+          ),
+          primaryColor: lightColors.primary,
+          // primaryColor: const Color(0xFF1b1b1b),
+          // primaryColorLight: const Color(0xFFf6f6f6),
+          // primaryColorDark: Colors.black,
+          textSelectionTheme: TextSelectionThemeData(
+            cursorColor: lightColors.primary, // Дефолтный цвет курсора
+          ),
+          textButtonTheme: TextButtonThemeData(
+            style: ButtonStyle(
+              backgroundColor: WidgetStatePropertyAll(Colors.transparent),
+              textStyle: WidgetStatePropertyAll(
+                CustomFonts.doto(
+                  color: lightColors.text,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 18,
+                ),
+              ),
+            ),
+          ),
+          dialogTheme: DialogThemeData(
+            backgroundColor: lightColors.background,
+            titleTextStyle: CustomFonts.doto(
+              color: lightColors.text,
+              fontSize: 22,
+            ),
+            contentTextStyle: CustomFonts.doto(
+              color: lightColors.text,
+              fontSize: 16,
+            ),
+          ),
+          textTheme: TextTheme(
+            displayLarge: CustomFonts.doto(
+              fontSize: 36,
+              fontWeight: FontWeight.bold,
+              color: lightColors.text,
+            ),
+            // displaySmall: CustomFonts.doto(
+            //   fontSize:
+            // ),
+            headlineLarge: CustomFonts.doto(
+              fontSize: 32,
+              color: lightColors.surface,
+            ),
+            bodyLarge: CustomFonts.doto(),
+            bodyMedium: CustomFonts.doto(
+              color: lightColors.surface,
+              fontSize: 16,
+            ),
+          ),
+          hintColor: lightColors.hint,
+          progressIndicatorTheme: ProgressIndicatorThemeData(
+            color: lightColors.primary,
+          ),
+          appBarTheme: AppBarTheme(
+            backgroundColor: Colors.transparent,
+            elevation: 0,
+            titleTextStyle: TextStyle(
+              color: lightColors.secondary,
+              fontSize: 24,
+            ),
+          ),
+          inputDecorationTheme: InputDecorationTheme(
+            fillColor: lightColors.background,
+            filled: true,
+            hintStyle: TextStyle(color: lightColors.hint),
+            focusedBorder: OutlineInputBorder(
+              borderSide: BorderSide(
+                color: lightColors.surfaceHighlight,
+                width: 2.0,
+              ),
+            ),
+            enabledBorder: OutlineInputBorder(
+              borderSide: BorderSide(color: lightColors.primary, width: 2.0),
+            ),
+          ),
+        ).copyWith(
+          extensions: [
+            AppColors(
+              primary: lightColors.primary,
+              secondary: lightColors.secondary,
+              background: lightColors.background,
+              surface: lightColors.surface,
+              surfaceHighlight: lightColors.surfaceHighlight,
+              hint: lightColors.hint,
+              text: lightColors.text,
+            ),
+            OAuthButtonTheme(
+              decoration: BoxDecoration(
+                border: Border.all(color: lightColors.primary, width: 2.0),
+                borderRadius: BorderRadius.circular(16),
+                color: lightColors.primary,
+              ),
+              padding: const EdgeInsets.all(20),
+            ),
+            AppSnackBarTheme(
+              error: SnackBarStyle(
+                backgroundColor: Colors.red[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              warning: SnackBarStyle(
+                backgroundColor: Colors.yellow[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              success: SnackBarStyle(
+                backgroundColor: Colors.green[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              padding: EdgeInsetsGeometry.symmetric(
+                horizontal: 16.0,
+                vertical: 8.0,
+              ),
+            ),
+          ],
+        ),
+    AppTheme.darkTheme:
+        ThemeData(
+          useMaterial3: true,
+          brightness: Brightness.dark,
+          scaffoldBackgroundColor: darkColors.background,
+          colorScheme: ColorScheme.dark(
+            primary: darkColors.primary, // активные элементы
+            secondary: darkColors.secondary, // вспомогательные
+            onSecondary: Colors.white,
+            surface: darkColors.background, // карточки / appBar
+          ),
+          primaryColor: darkColors.primary,
+          // primaryColor: const Color(0xFF1b1b1b),
+          // primaryColorLight: const Color(0xFFf6f6f6),
+          // primaryColorDark: Colors.black,
+          textSelectionTheme: TextSelectionThemeData(
+            cursorColor: darkColors.primary, // Дефолтный цвет курсора
+          ),
+          textButtonTheme: TextButtonThemeData(
+            style: ButtonStyle(
+              backgroundColor: WidgetStatePropertyAll(Colors.transparent),
+              textStyle: WidgetStatePropertyAll(
+                CustomFonts.doto(
+                  color: darkColors.text,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 18,
+                ),
+              ),
+            ),
+          ),
+          dialogTheme: DialogThemeData(
+            backgroundColor: darkColors.background,
+            titleTextStyle: CustomFonts.doto(
+              color: darkColors.text,
+              fontSize: 22,
+            ),
+            contentTextStyle: CustomFonts.doto(
+              color: darkColors.text,
+              fontSize: 16,
+            ),
+          ),
+          textTheme: TextTheme(
+            displayLarge: CustomFonts.doto(
+              fontSize: 36,
+              fontWeight: FontWeight.bold,
+              color: darkColors.text,
+            ),
+            // displaySmall: CustomFonts.doto(
+            //   fontSize:
+            // ),
+            headlineLarge: CustomFonts.doto(
+              fontSize: 32,
+              color: darkColors.surface,
+            ),
+            bodyLarge: CustomFonts.doto(),
+            bodyMedium: CustomFonts.doto(
+              color: darkColors.surface,
+              fontSize: 16,
+            ),
+          ),
+          hintColor: darkColors.hint,
+          progressIndicatorTheme: ProgressIndicatorThemeData(
+            color: darkColors.primary,
+          ),
+          appBarTheme: AppBarTheme(
+            backgroundColor: Colors.transparent,
+            elevation: 0,
+            titleTextStyle: TextStyle(
+              color: darkColors.secondary,
+              fontSize: 24,
+            ),
+          ),
+          inputDecorationTheme: InputDecorationTheme(
+            fillColor: darkColors.background,
+            filled: true,
+            hintStyle: TextStyle(color: darkColors.hint),
+            focusedBorder: OutlineInputBorder(
+              borderSide: BorderSide(
+                color: darkColors.surfaceHighlight,
+                width: 2.0,
+              ),
+            ),
+            enabledBorder: OutlineInputBorder(
+              borderSide: BorderSide(color: darkColors.primary, width: 2.0),
+            ),
+          ),
+        ).copyWith(
+          extensions: [
+            AppColors(
+              primary: darkColors.primary,
+              secondary: darkColors.secondary,
+              background: darkColors.background,
+              surface: darkColors.surface,
+              surfaceHighlight: darkColors.surfaceHighlight,
+              hint: darkColors.hint,
+              text: darkColors.text,
+            ),
+            OAuthButtonTheme(
+              decoration: BoxDecoration(
+                border: Border.all(color: darkColors.primary, width: 2.0),
+                borderRadius: BorderRadius.circular(16),
+                color: darkColors.primary,
+              ),
+              padding: const EdgeInsets.all(20),
+            ),
+            AppSnackBarTheme(
+              error: SnackBarStyle(
+                backgroundColor: Colors.red[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              warning: SnackBarStyle(
+                backgroundColor: Colors.yellow[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              success: SnackBarStyle(
+                backgroundColor: Colors.green[600]!,
+                textColor: Colors.black,
+                fontSize: 16,
+              ),
+              padding: EdgeInsetsGeometry.symmetric(
+                horizontal: 16.0,
+                vertical: 8.0,
+              ),
+            ),
+          ],
+        ),
+  };
